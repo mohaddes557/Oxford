@@ -1,0 +1,493 @@
+*{
+    box-sizing: border-box;
+}
+ body{
+    margin: 0;
+    padding: 0;
+ }
+ .crl{
+    clear: both;
+ }
+ #head{
+    width: 100%;
+    height: 700px;
+    background-image: url("../img/v.jpg");
+    background-repeat: none;
+    background-size: 100% 100%;
+    z-index: -1;
+ }
+
+ #head>h1{
+    font-size: 50px;
+    text-shadow: 2px 2px 0 #fff;
+    color: #008b8b;
+
+ }
+ .headmobile{
+    display: none;
+ }
+ #head, h1, h3 {
+    text-align: center;
+    color:#008b8b ;
+    text-shadow: 2px 2px 1 black;
+}
+#navbar {
+    position: fixed;
+    width: 100%;
+    height: 49px;
+    background-color: #008b8b;
+    z-index: +5;
+
+
+}
+#leftnav{
+   float: left;
+   
+}
+#rightnav{
+   float: right;
+   margin-right: 5px;
+}
+.search{
+   border-radius: 0 10px 0 10px;
+   transition: width 3s;
+   background-color: #008b8b;
+   border: solid 1px white ;
+   background-image: url("../img/er.png");
+   background-size: 40px;
+   background-repeat: no-repeat;
+   width: 217px;
+   background-position: 5px 5px;
+   box-sizing: border-box;
+
+}
+
+input[type=search]{
+   padding: 15px 20px 15px 20px;
+   box-sizing: border-box;
+}
+.search:focus{
+   width: 300px;
+   background-color: white;
+
+}
+
+.search::placeholder{
+   font-size: 20px;
+   color: darkgray;
+   text-shadow: 2px 2px 10 black;
+}
+ nav>ul{
+   padding: 0;
+   list-style: none;
+   background-color: #008b8b;
+   margin-top: 0;
+ }
+ nav>ul>li{
+   display: inline-block;
+   font-size: 25px;
+   border-right: 1px white;
+ }
+
+ nav ul :last-child {
+   border-right: none;
+ }
+
+ nav>ul>li>a ,nav>ul>li>ul>li>a{
+   text-decoration: none;
+   display: block;
+   color: white;
+   padding: 10px 20px;
+
+}
+nav>ul>li>ul{
+   position: absolute;
+   display: none;
+   background-color: #008b8b;
+   margin: auto;
+
+}
+
+nav>ul>li>ul>li{
+   border-bottom: 1px solid white;
+   font-size: 15px;
+   padding: 10px 32px;
+
+}
+
+nav>ul>li:hover>ul{
+display: block;
+}
+
+.active, .active a{
+   color: white;
+   text-decoration: underline;
+   background-color: black;
+}
+.logo{
+   float: left;
+   margin-top: 6% ;
+   width: 10%;
+   animation: coin 9s linear 2s infinite
+
+}
+@keyframes coin {
+   0%{
+      filter: blur(0px) ;
+      transform: rotateY(0deg);
+   }
+   25%{
+      filter: brightness(70%)
+
+   }
+   50%{
+      filter: contrast(180%)
+   }
+   75%{
+      filter: grayscale(100%)
+   }
+   100%{
+      filter: saturate(4%);
+      transform: rotateY(360deg);
+   }
+}
+.mainsection{
+   width: 70%;
+   margin: 0 auto;
+}
+#main{
+   font-size: 20px;
+   text-align: justify;
+}
+h1{
+   font-size: 45px;
+}
+#main2{
+   margin-top: 10em;
+}
+
+#main4>a{
+   display: inline-block;
+   padding: 2%;
+   box-sizing: border-box;
+   width: 24%;
+}
+#main4>a img{
+   display: block;
+   width: 100px;
+   height: 100%;
+   animation: filter 9s linear 2s infinite;
+  filter: sepia(100%);
+}
+
+@keyframes filter{
+   0%{
+      filter: blur(0px) ;
+   }
+   25%{
+      filter: brightness(70%)
+
+   }
+   50%{
+      filter: contrast(180%)
+   }
+   75%{
+      filter: grayscale(100%)
+   }
+   100%{
+      filter: saturate(4%);
+     
+   }
+}
+#main2>div{
+   width: 33%;
+   float: left;
+   box-sizing: border-box;
+   padding: 10px;
+}
+#main2>div>img{
+   width: 100%;
+   height: 222px;
+   display: block;
+}
+
+#main2>div>p{
+      font-size: 20px;
+      color: #1a1a1a;
+      text-indent: 30px;
+   }
+
+#main2>p{
+   font-size: 30px;
+   color: #00b3b3b3;;
+
+}
+h2{
+   color: #008b8b;
+} 
+#main4{
+   margin-top: 100px;
+}
+#main4>p{
+   font-size: 25px;
+   color: #1a1a1a;
+   font-weight: bold;
+   text-transform: uppercase;
+}
+.main3{
+   margin-top: 100px;
+   width: 100%;
+   height: 500px;
+   background-image: url('../img/The-Manor-House-at-Foxhills.jpg');
+   background-repeat: no-repeat;
+   background-size: 100% 100%;
+   animation: slider 19s linear 2s infinite;
+}
+@keyframes slider{
+     0%{
+     background-image: url('../img/Bodleian_Library.jpg');
+     background-size: 100% 100%;
+   }
+25%{
+   background-image: url('../img/Punting_in_Oxford.jpg');
+   background-size: 100% 100%;
+}
+
+50%{
+   background-image: url('../img/Radcliffe_camera_and_All_Souls_College.jpg');
+   background-size: 100% 100%;
+}
+75%{
+   background-image: url('../img/Traveling_through_time.jpg');
+   background-size: 100% 100%;
+
+}
+100%{
+   background-image: url('../img/o.jpg');
+   background-size: 100% 100%;
+}
+
+}
+
+.footer{
+   background-color: #008b8b;
+   /* overflow: auto; */
+   padding-top: 3%;
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+}
+
+
+.lablcol{
+   width: 10%;
+   
+}
+.row{
+   display: flex;
+   justify-content: space-between;
+}
+
+input[type=text], textarea{
+width: 70%;
+padding: 12px;
+border:1px solid #00e6e6;
+border-radius: 4px;
+box-sizing: border-box;
+resize: vertical;
+margin: 10px 0;
+}
+
+textarea::placeholder, input::placeholder{
+   color: #008b8b;
+
+}
+
+.send{
+   background-color: #00e6e6;
+  /* position: absolute;
+  right: 0; */
+  margin-left: 450px;
+  margin-right: 143px;
+   margin-bottom: 10px;
+   width: 170px;
+   height: 40px;
+   color: white;
+   border: 1px solid white;
+   border-radius:5px ;
+}
+.send:hover{
+   box-shadow: 0 20px 20px rgba(0, 0, 0, 0.7);
+   cursor: pointer;
+}
+
+textarea {
+   resize: none;
+}
+
+.fildcol{
+   width: 70%;
+}
+
+.leb{
+   color: white;
+   padding: 10px 0;
+   margin: 10px 5px ;
+}
+
+.footer>.lastfooter>ul, .footer>.lastfooter>ul>li>a{
+list-style: none;
+text-decoration: none;
+font-size: 50px;
+color: #00e6e6;
+}
+
+
+.footer>.lastfooter>ul{
+   display: flex;
+   justify-content: space-between;
+   width: 400px;
+}
+
+.footer>.lastfooter>ul>li>a>i:hover{
+   color: white;
+
+}
+.footer h1{
+   color: white;
+}
+.lastfooter>a, .lastfooter>p{
+   text-decoration: none;
+   display: block;
+   color: white;
+   font-size: 20px;
+   font-weight: bold;
+   text-align: center;
+}
+.submit{
+   background-color: #00e6e6;
+   margin-left: 460px;
+   margin-bottom: 100px;
+   /* float: right; */
+   color: white;
+   width: 290px;
+   height: 50px;
+   font-size: 20px;
+}
+ 
+.lable{
+   color: #008b8b;
+   font-size: 20px;
+   font-weight: bold;
+}
+
+.submit:hover{
+   box-shadow:0 5px 5px #008b8b ;
+   cursor: pointer;
+}
+.about1>img{
+   float: left;
+   
+}
+
+.about1>p , .about>p{
+font-size: 20px ;
+text-align: justify;
+}
+
+
+.i{
+   float: left;
+   width: 22%;
+   margin-top: 20px;
+   box-sizing: border-box;
+   padding: 10px;
+
+}
+.i>img{
+   width: 100%;
+   height: 110px;
+   display: block;
+}
+i>p{
+   width: 100%;
+   display: block;
+
+}
+
+.servic{
+   transition: transform 5s linear;
+}
+
+
+.servic:hover{
+   transform:scale(1.2) ;
+}
+
+.p{
+   width: 70%;
+   display: inline-block;
+   text-align: justify;
+   box-sizing: border-box;
+   padding: 10px;
+
+
+}
+
+
+.real>img {
+   width: 200px;
+   display: block;
+   height: 250px;
+}
+.me{
+   width: 65%;
+   display: inline-block;
+   text-align: justify;
+}
+.me>p{
+   width: 100%;
+   font-size: 20px;
+   box-sizing: border-box;
+   padding-left: 15px;
+
+}
+.real {
+   float: left;
+   width: 32%;
+   box-sizing: border-box;
+   position: relative;
+}
+
+.real:hover .overlay {
+   opacity: 0.7;
+   background-color: #008b8b;
+   width: 200px;
+}
+.overlay {
+   position: absolute;
+   opacity: 0 ;
+   top: 0;
+   left: 0;
+   right: 0;
+   height: 100%;
+   width: 0;
+   transition:width 2s linear;
+
+}
+
+.text>ul>li>a , .text>ul>li , .text  {
+color: white;
+font-size: 30px;
+text-decoration: none;
+list-style: none;
+text-align: center;
+}
+#continer{
+   width: 100%;
+}
+
+/* .row{
+   position: relative;
+   
+} */
